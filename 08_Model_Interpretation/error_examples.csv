@@ -1,0 +1,11 @@
+﻿source_row,error_type,probability,is_canceled,prediction,hotel,lead_time,country,market_segment,arrival_date_year,arrival_date_month,stays_in_week_nights,stays_in_weekend_nights,previous_cancellations
+99632,FP,0.9522828407790956,0,1,City Hotel,38,PRT,Offline TA/TO,2016,October,3,0,0
+85331,FP,0.9409397003762596,0,1,City Hotel,47,PRT,Groups,2016,March,4,0,0
+91016,FP,0.9267762042289623,0,1,City Hotel,87,PRT,Offline TA/TO,2016,June,2,2,0
+114599,FP,0.9202812527897493,0,1,City Hotel,221,PRT,Offline TA/TO,2017,June,2,0,0
+114600,FP,0.9202812527897493,0,1,City Hotel,221,PRT,Offline TA/TO,2017,June,2,0,0
+4695,FN,0.0018808265160312264,1,0,Resort Hotel,24,GBR,Offline TA/TO,2016,March,5,2,0
+4696,FN,0.0018808265160312264,1,0,Resort Hotel,24,GBR,Offline TA/TO,2016,March,5,2,0
+4701,FN,0.0018808265160312264,1,0,Resort Hotel,24,GBR,Offline TA/TO,2016,March,5,2,0
+4709,FN,0.0018808265160312264,1,0,Resort Hotel,24,GBR,Offline TA/TO,2016,March,5,2,0
+44035,FN,0.002772005646158949,1,0,City Hotel,83,ITA,Offline TA/TO,2015,September,1,0,0

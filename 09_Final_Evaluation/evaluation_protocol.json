@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-16T09:47:01.347768+00:00",
+  "selected_model": "hist_gradient_boosting",
+  "selected_threshold": 0.36,
+  "decision_rule": "probability > threshold",
+  "policy_sha256": "04c227ee0787e1eacb94d8b5944bd9fa7fa9103d9d98bb241c1235dd007322ae",
+  "comparison_models_sha256": {
+    "logistic": "857fd664fd62c1c17c42ff14578c3b7824d041502f2484d5144f9f1d953bdbf5",
+    "tree": "49de402c933112a7c5aa0d50a43c6801c5a10fd773015f8683c58bf4c0f7ea19",
+    "random_forest": "8c9478f7c7632c628f84a73bbe9489597f4c592edbb4eed682f2acbb4949f5ec"
+  },
+  "comparison_threshold": 0.5,
+  "comparison_only": "No model selection using test results",
+  "subgroups": [
+    "hotel",
+    "lead_time_band",
+    "market_segment",
+    "distribution_channel",
+    "arrival_date_month",
+    "arrival_date_year"
+  ],
+  "bootstrap": {
+    "unit": "exact identical test CSV lines",
+    "repeats": 1000,
+    "seed": 42,
+    "metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1"
+    ],
+    "interval": "percentile 2.5%-97.5%"
+  },
+  "no_refitting": true
+}

@@ -1,0 +1,82 @@
+{
+  "train_rows": 83573,
+  "validation_rows": 17922,
+  "raw_input_columns": 21,
+  "derived_columns": [
+    "total_nights",
+    "total_guests",
+    "has_children",
+    "zero_guests",
+    "zero_nights"
+  ],
+  "transformed_features": 293,
+  "train_matrix_shape": [
+    83573,
+    293
+  ],
+  "validation_matrix_shape": [
+    17922,
+    293
+  ],
+  "training_quality": {
+    "missing_values": {
+      "children": 3,
+      "country": 319,
+      "agent": 11231,
+      "company": 78931
+    },
+    "duplicate_extra_rows": 22194,
+    "zero_guests": 134,
+    "zero_nights": 500,
+    "negative_adr": 0,
+    "max_adr": 5400.0
+  },
+  "training_medians": {
+    "lead_time": 70.0,
+    "arrival_date_year": 2016.0,
+    "arrival_date_week_number": 28.0,
+    "arrival_date_day_of_month": 16.0,
+    "stays_in_weekend_nights": 1.0,
+    "stays_in_week_nights": 2.0,
+    "adults": 2.0,
+    "children": 0.0,
+    "babies": 0.0,
+    "is_repeated_guest": 0.0,
+    "previous_cancellations": 0.0,
+    "previous_bookings_not_canceled": 0.0,
+    "total_nights": 3.0,
+    "total_guests": 2.0,
+    "has_children": 0.0,
+    "zero_guests": 0.0,
+    "zero_nights": 0.0
+  },
+  "excluded_columns": {
+    "is_canceled": "Hedef; modele girdi olarak verilmez.",
+    "reservation_status": "Sonucu doğrudan bildirir.",
+    "reservation_status_date": "Son durumun tarihidir.",
+    "assigned_room_type": "Oda ataması rezervasyondan sonra değişebilir.",
+    "booking_changes": "Rezervasyon sonrasındaki değişiklikleri içerir.",
+    "days_in_waiting_list": "Son bekleme süresi ilk kayıt anında bilinmeyebilir.",
+    "deposit_type": "Bu ilk sürümde kayıt anındaki değeri doğrulanmadı.",
+    "adr": "Son hesaplanan ortalama fiyatın ilk rezervasyonda bilindiği doğrulanmadı.",
+    "required_car_parking_spaces": "İsteklerin kaydedildiği zaman doğrulanmadı.",
+    "total_of_special_requests": "İstekler rezervasyon sonrasında güncellenebilir.",
+    "company": "Çok yüksek eksiklik; ilk modelde kapsam dışı. Agent ile birlikte ayrıca denenebilir."
+  },
+  "category_min_frequency": 20,
+  "row_policy": "All rows retained; zero-guest and zero-night flags added.",
+  "split_policy": "Only training fit; validation transform; test file not loaded.",
+  "checks": {
+    "finite_matrices": true,
+    "same_feature_order": true,
+    "excluded_fields_invariance": true,
+    "missing_and_unseen_inputs": true,
+    "saved_processor_roundtrip": true,
+    "group_ids_match_unique_rows": true
+  },
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1"
+  }
+}

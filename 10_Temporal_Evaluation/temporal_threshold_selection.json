@@ -1,0 +1,5 @@
+{
+  "logistic": 0.19,
+  "tree": 0.12,
+  "hist_gradient_boosting": 0.17
+}

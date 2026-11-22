@@ -1,0 +1,102 @@
+{
+  "source_sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06",
+  "split_summary": [
+    {
+      "split": "train",
+      "rows": 48769,
+      "canceled": 17585,
+      "cancellation_rate": 0.360577416,
+      "arrival_min": "2015-07-01",
+      "arrival_max": "2016-06-30",
+      "status_max": "2016-06-30"
+    },
+    {
+      "split": "excluded_train_late_label",
+      "rows": 388,
+      "canceled": 0,
+      "cancellation_rate": 0.0,
+      "arrival_min": "2016-06-14",
+      "arrival_max": "2016-06-30",
+      "status_max": "2016-07-19"
+    },
+    {
+      "split": "validation",
+      "rows": 29153,
+      "canceled": 10894,
+      "cancellation_rate": 0.3736836689,
+      "arrival_min": "2016-07-01",
+      "arrival_max": "2016-12-31",
+      "status_max": "2016-12-31"
+    },
+    {
+      "split": "test",
+      "rows": 40687,
+      "canceled": 15745,
+      "cancellation_rate": 0.3869786418,
+      "arrival_min": "2017-01-01",
+      "arrival_max": "2017-08-31",
+      "status_max": "2017-09-14"
+    },
+    {
+      "split": "excluded_validation_late_label",
+      "rows": 393,
+      "canceled": 0,
+      "cancellation_rate": 0.0,
+      "arrival_min": "2016-12-13",
+      "arrival_max": "2016-12-31",
+      "status_max": "2017-01-14"
+    }
+  ],
+  "thresholds": {
+    "logistic": 0.19,
+    "tree": 0.12,
+    "hist_gradient_boosting": 0.17
+  },
+  "selected_model": "hist_gradient_boosting",
+  "test_metrics": {
+    "threshold": 0.17,
+    "accuracy": 0.7216064099097992,
+    "precision": 0.5989695340501792,
+    "recall": 0.8490949507780248,
+    "f1": 0.7024300538552476,
+    "tn": 15991,
+    "fp": 8951,
+    "fn": 2376,
+    "tp": 13369,
+    "alerts": 22320,
+    "roc_auc": 0.8280863951143407,
+    "average_precision": 0.7728287321636967,
+    "brier_score": 0.16988377438862123
+  },
+  "random_test_metrics": {
+    "threshold": 0.36,
+    "accuracy": 0.8176026823134954,
+    "precision": 0.7089015621125713,
+    "recall": 0.861923424781429,
+    "f1": 0.7779591836734694,
+    "tn": 8913,
+    "fp": 2348,
+    "fn": 916,
+    "tp": 5718,
+    "alerts": 8066,
+    "roc_auc": 0.9218448235801302,
+    "average_precision": 0.885924215546979,
+    "brier_score": 0.10854765838036606
+  },
+  "test_rows": 40687,
+  "checks": {
+    "chronology": true,
+    "label_cutoffs": true,
+    "duplicate_group_overlap_zero": true,
+    "original_artifacts_unchanged": true,
+    "saved_policy_roundtrip": true,
+    "subgroup_counts": true
+  },
+  "limitations": [
+    "Exploratory: model family and hyperparameters inherited from prior full-data study.",
+    "Arrival cohort is not booking-time deployment; future arrivals may be booked earlier.",
+    "reservation_status_date used only for label-availability exclusion, never a feature.",
+    "2017 cohort covers January-August only; seasonal mix, training size and thresholds differ.",
+    "Random and temporal test cohorts overlap and are not a paired independent model comparison."
+  ]
+}

@@ -1,0 +1,460 @@
+﻿{
+    "training_rows":  83573,
+    "canceled":  30957,
+    "cancellation_percent":  37.041867588814569,
+    "train_sha256":  "DD4B85B80998208E549E9CF6149F5EA33B16CA149E4F65D3FD3B27F1AC570DE3",
+    "source":  "data/splits/train.csv",
+    "summaries":  {
+                      "hotel":  [
+                                    {
+                                        "category":  "City Hotel",
+                                        "bookings":  55479,
+                                        "canceled":  23179,
+                                        "not_canceled":  32300,
+                                        "cancellation_percent":  41.7798
+                                    },
+                                    {
+                                        "category":  "Resort Hotel",
+                                        "bookings":  28094,
+                                        "canceled":  7778,
+                                        "not_canceled":  20316,
+                                        "cancellation_percent":  27.6856
+                                    }
+                                ],
+                      "month":  [
+                                    {
+                                        "category":  "January",
+                                        "bookings":  3981,
+                                        "canceled":  1141,
+                                        "not_canceled":  2840,
+                                        "cancellation_percent":  28.6611
+                                    },
+                                    {
+                                        "category":  "February",
+                                        "bookings":  5338,
+                                        "canceled":  1698,
+                                        "not_canceled":  3640,
+                                        "cancellation_percent":  31.8097
+                                    },
+                                    {
+                                        "category":  "March",
+                                        "bookings":  6996,
+                                        "canceled":  2339,
+                                        "not_canceled":  4657,
+                                        "cancellation_percent":  33.4334
+                                    },
+                                    {
+                                        "category":  "April",
+                                        "bookings":  7807,
+                                        "canceled":  3195,
+                                        "not_canceled":  4612,
+                                        "cancellation_percent":  40.9248
+                                    },
+                                    {
+                                        "category":  "May",
+                                        "bookings":  8452,
+                                        "canceled":  3460,
+                                        "not_canceled":  4992,
+                                        "cancellation_percent":  40.9371
+                                    },
+                                    {
+                                        "category":  "June",
+                                        "bookings":  7571,
+                                        "canceled":  3085,
+                                        "not_canceled":  4486,
+                                        "cancellation_percent":  40.7476
+                                    },
+                                    {
+                                        "category":  "July",
+                                        "bookings":  8839,
+                                        "canceled":  3338,
+                                        "not_canceled":  5501,
+                                        "cancellation_percent":  37.7645
+                                    },
+                                    {
+                                        "category":  "August",
+                                        "bookings":  9772,
+                                        "canceled":  3673,
+                                        "not_canceled":  6099,
+                                        "cancellation_percent":  37.587
+                                    },
+                                    {
+                                        "category":  "September",
+                                        "bookings":  7500,
+                                        "canceled":  2929,
+                                        "not_canceled":  4571,
+                                        "cancellation_percent":  39.0533
+                                    },
+                                    {
+                                        "category":  "October",
+                                        "bookings":  7923,
+                                        "canceled":  3075,
+                                        "not_canceled":  4848,
+                                        "cancellation_percent":  38.8111
+                                    },
+                                    {
+                                        "category":  "November",
+                                        "bookings":  4639,
+                                        "canceled":  1430,
+                                        "not_canceled":  3209,
+                                        "cancellation_percent":  30.8256
+                                    },
+                                    {
+                                        "category":  "December",
+                                        "bookings":  4755,
+                                        "canceled":  1594,
+                                        "not_canceled":  3161,
+                                        "cancellation_percent":  33.5226
+                                    }
+                                ],
+                      "lead_time":  [
+                                        {
+                                            "category":  "0-7",
+                                            "bookings":  13806,
+                                            "canceled":  1318,
+                                            "not_canceled":  12488,
+                                            "cancellation_percent":  9.5466
+                                        },
+                                        {
+                                            "category":  "8-30",
+                                            "bookings":  13412,
+                                            "canceled":  3837,
+                                            "not_canceled":  9575,
+                                            "cancellation_percent":  28.6087
+                                        },
+                                        {
+                                            "category":  "31-90",
+                                            "bookings":  20302,
+                                            "canceled":  7526,
+                                            "not_canceled":  12776,
+                                            "cancellation_percent":  37.0702
+                                        },
+                                        {
+                                            "category":  "91-180",
+                                            "bookings":  18476,
+                                            "canceled":  8243,
+                                            "not_canceled":  10233,
+                                            "cancellation_percent":  44.6146
+                                        },
+                                        {
+                                            "category":  "181-365",
+                                            "bookings":  15277,
+                                            "canceled":  8480,
+                                            "not_canceled":  6797,
+                                            "cancellation_percent":  55.5083
+                                        },
+                                        {
+                                            "category":  "366+",
+                                            "bookings":  2300,
+                                            "canceled":  1553,
+                                            "not_canceled":  747,
+                                            "cancellation_percent":  67.5217
+                                        }
+                                    ],
+                      "market_segment":  [
+                                             {
+                                                 "category":  "Online TA",
+                                                 "bookings":  39803,
+                                                 "canceled":  14674,
+                                                 "not_canceled":  25129,
+                                                 "cancellation_percent":  36.8666
+                                             },
+                                             {
+                                                 "category":  "Offline TA/TO",
+                                                 "bookings":  16869,
+                                                 "canceled":  5746,
+                                                 "not_canceled":  11123,
+                                                 "cancellation_percent":  34.0625
+                                             },
+                                             {
+                                                 "category":  "Groups",
+                                                 "bookings":  13861,
+                                                 "canceled":  8474,
+                                                 "not_canceled":  5387,
+                                                 "cancellation_percent":  61.1356
+                                             },
+                                             {
+                                                 "category":  "Direct",
+                                                 "bookings":  8693,
+                                                 "canceled":  1371,
+                                                 "not_canceled":  7322,
+                                                 "cancellation_percent":  15.7713
+                                             },
+                                             {
+                                                 "category":  "Corporate",
+                                                 "bookings":  3670,
+                                                 "canceled":  591,
+                                                 "not_canceled":  3079,
+                                                 "cancellation_percent":  16.1035
+                                             },
+                                             {
+                                                 "category":  "Complementary",
+                                                 "bookings":  504,
+                                                 "canceled":  62,
+                                                 "not_canceled":  442,
+                                                 "cancellation_percent":  12.3016
+                                             },
+                                             {
+                                                 "category":  "Aviation",
+                                                 "bookings":  172,
+                                                 "canceled":  38,
+                                                 "not_canceled":  134,
+                                                 "cancellation_percent":  22.093
+                                             },
+                                             {
+                                                 "category":  "Undefined",
+                                                 "bookings":  1,
+                                                 "canceled":  1,
+                                                 "not_canceled":  0,
+                                                 "cancellation_percent":  100
+                                             }
+                                         ],
+                      "distribution_channel":  [
+                                                   {
+                                                       "category":  "TA/TO",
+                                                       "bookings":  68710,
+                                                       "canceled":  28249,
+                                                       "not_canceled":  40461,
+                                                       "cancellation_percent":  41.1134
+                                                   },
+                                                   {
+                                                       "category":  "Direct",
+                                                       "bookings":  10109,
+                                                       "canceled":  1760,
+                                                       "not_canceled":  8349,
+                                                       "cancellation_percent":  17.4102
+                                                   },
+                                                   {
+                                                       "category":  "Corporate",
+                                                       "bookings":  4615,
+                                                       "canceled":  922,
+                                                       "not_canceled":  3693,
+                                                       "cancellation_percent":  19.9783
+                                                   },
+                                                   {
+                                                       "category":  "GDS",
+                                                       "bookings":  135,
+                                                       "canceled":  23,
+                                                       "not_canceled":  112,
+                                                       "cancellation_percent":  17.037
+                                                   },
+                                                   {
+                                                       "category":  "Undefined",
+                                                       "bookings":  4,
+                                                       "canceled":  3,
+                                                       "not_canceled":  1,
+                                                       "cancellation_percent":  75
+                                                   }
+                                               ]
+                  },
+    "year_month":  [
+                       {
+                           "year":  2015,
+                           "month":  "July",
+                           "month_number":  7,
+                           "bookings":  1890,
+                           "canceled":  857,
+                           "cancellation_percent":  45.3439
+                       },
+                       {
+                           "year":  2015,
+                           "month":  "August",
+                           "month_number":  8,
+                           "bookings":  2749,
+                           "canceled":  1139,
+                           "cancellation_percent":  41.4332
+                       },
+                       {
+                           "year":  2015,
+                           "month":  "September",
+                           "month_number":  9,
+                           "bookings":  3602,
+                           "canceled":  1464,
+                           "cancellation_percent":  40.6441
+                       },
+                       {
+                           "year":  2015,
+                           "month":  "October",
+                           "month_number":  10,
+                           "bookings":  3452,
+                           "canceled":  1218,
+                           "cancellation_percent":  35.2839
+                       },
+                       {
+                           "year":  2015,
+                           "month":  "November",
+                           "month_number":  11,
+                           "bookings":  1611,
+                           "canceled":  362,
+                           "cancellation_percent":  22.4705
+                       },
+                       {
+                           "year":  2015,
+                           "month":  "December",
+                           "month_number":  12,
+                           "bookings":  2061,
+                           "canceled":  631,
+                           "cancellation_percent":  30.6162
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "January",
+                           "month_number":  1,
+                           "bookings":  1471,
+                           "canceled":  317,
+                           "cancellation_percent":  21.55
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "February",
+                           "month_number":  2,
+                           "bookings":  2551,
+                           "canceled":  793,
+                           "cancellation_percent":  31.0858
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "March",
+                           "month_number":  3,
+                           "bookings":  3349,
+                           "canceled":  1001,
+                           "cancellation_percent":  29.8895
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "April",
+                           "month_number":  4,
+                           "bookings":  3794,
+                           "canceled":  1421,
+                           "cancellation_percent":  37.4539
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "May",
+                           "month_number":  5,
+                           "bookings":  3897,
+                           "canceled":  1406,
+                           "cancellation_percent":  36.079
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "June",
+                           "month_number":  6,
+                           "bookings":  3596,
+                           "canceled":  1370,
+                           "cancellation_percent":  38.0979
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "July",
+                           "month_number":  7,
+                           "bookings":  3200,
+                           "canceled":  1092,
+                           "cancellation_percent":  34.125
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "August",
+                           "month_number":  8,
+                           "bookings":  3584,
+                           "canceled":  1274,
+                           "cancellation_percent":  35.5469
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "September",
+                           "month_number":  9,
+                           "bookings":  3898,
+                           "canceled":  1465,
+                           "cancellation_percent":  37.5834
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "October",
+                           "month_number":  10,
+                           "bookings":  4471,
+                           "canceled":  1857,
+                           "cancellation_percent":  41.5343
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "November",
+                           "month_number":  11,
+                           "bookings":  3028,
+                           "canceled":  1068,
+                           "cancellation_percent":  35.2708
+                       },
+                       {
+                           "year":  2016,
+                           "month":  "December",
+                           "month_number":  12,
+                           "bookings":  2694,
+                           "canceled":  963,
+                           "cancellation_percent":  35.7461
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "January",
+                           "month_number":  1,
+                           "bookings":  2510,
+                           "canceled":  824,
+                           "cancellation_percent":  32.8287
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "February",
+                           "month_number":  2,
+                           "bookings":  2787,
+                           "canceled":  905,
+                           "cancellation_percent":  32.4722
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "March",
+                           "month_number":  3,
+                           "bookings":  3647,
+                           "canceled":  1338,
+                           "cancellation_percent":  36.6877
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "April",
+                           "month_number":  4,
+                           "bookings":  4013,
+                           "canceled":  1774,
+                           "cancellation_percent":  44.2063
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "May",
+                           "month_number":  5,
+                           "bookings":  4555,
+                           "canceled":  2054,
+                           "cancellation_percent":  45.0933
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "June",
+                           "month_number":  6,
+                           "bookings":  3975,
+                           "canceled":  1715,
+                           "cancellation_percent":  43.1447
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "July",
+                           "month_number":  7,
+                           "bookings":  3749,
+                           "canceled":  1389,
+                           "cancellation_percent":  37.0499
+                       },
+                       {
+                           "year":  2017,
+                           "month":  "August",
+                           "month_number":  8,
+                           "bookings":  3439,
+                           "canceled":  1260,
+                           "cancellation_percent":  36.6386
+                       }
+                   ]
+}

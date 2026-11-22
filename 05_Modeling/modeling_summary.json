@@ -1,0 +1,134 @@
+{
+  "train_rows": 83573,
+  "validation_rows": 17922,
+  "positive_label": 1,
+  "decision_rule": "probability > 0.5",
+  "comparison_metric": "validation F1",
+  "hyperparameters": {
+    "dummy": {
+      "constant": null,
+      "random_state": null,
+      "strategy": "prior"
+    },
+    "logistic": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 3000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tree": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 8,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 20,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    }
+  },
+  "highest_validation_f1": {
+    "model_id": "tree",
+    "model": "Karar Ağacı",
+    "f1": 0.7390045887751501
+  },
+  "validation_results": [
+    {
+      "model_id": "dummy",
+      "model": "Çoğunluk referansı",
+      "split": "validation",
+      "rows": 17922,
+      "fit_seconds": 0.9280387999997401,
+      "accuracy": 0.6298962169400737,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.37010378305992636,
+      "brier_score": 0.2331270719821506,
+      "log_loss": 0.6590111052885086,
+      "tn": 11289,
+      "fp": 0,
+      "fn": 6633,
+      "tp": 0
+    },
+    {
+      "model_id": "logistic",
+      "model": "Lojistik Regresyon",
+      "split": "validation",
+      "rows": 17922,
+      "fit_seconds": 2.169696799999656,
+      "accuracy": 0.7797678830487669,
+      "balanced_accuracy": 0.744536944522269,
+      "precision": 0.7490727002967359,
+      "recall": 0.6089250716116388,
+      "f1": 0.6717671517671517,
+      "roc_auc": 0.8590193525403206,
+      "average_precision": 0.8011656192168113,
+      "brier_score": 0.1447187277678671,
+      "log_loss": 0.44344191861539,
+      "tn": 9936,
+      "fp": 1353,
+      "fn": 2594,
+      "tp": 4039
+    },
+    {
+      "model_id": "tree",
+      "model": "Karar Ağacı",
+      "split": "validation",
+      "rows": 17922,
+      "fit_seconds": 1.6764071999996304,
+      "accuracy": 0.7937172190603727,
+      "balanced_accuracy": 0.7927619450320851,
+      "precision": 0.6949017525225704,
+      "recall": 0.7890848786371174,
+      "f1": 0.7390045887751501,
+      "roc_auc": 0.8838978056298311,
+      "average_precision": 0.8145963473322624,
+      "brier_score": 0.13073671467502904,
+      "log_loss": 0.4109255913132582,
+      "tn": 8991,
+      "fp": 2298,
+      "fn": 1399,
+      "tp": 5234
+    }
+  ],
+  "checks": {
+    "dummy": {
+      "saved_pipeline_roundtrip": true,
+      "finite_probabilities": true,
+      "confusion_counts_reconciled": true
+    },
+    "logistic": {
+      "saved_pipeline_roundtrip": true,
+      "finite_probabilities": true,
+      "confusion_counts_reconciled": true
+    },
+    "tree": {
+      "saved_pipeline_roundtrip": true,
+      "finite_probabilities": true,
+      "confusion_counts_reconciled": true
+    }
+  },
+  "sklearn_version": "1.9.1",
+  "split_hashes": {
+    "train": "DD4B85B80998208E549E9CF6149F5EA33B16CA149E4F65D3FD3B27F1AC570DE3",
+    "validation": "ED78DDAEB598AC85CDA60C39D90FDF85773DFA9FE182DE701141D25AD3FF0EA0"
+  }
+}

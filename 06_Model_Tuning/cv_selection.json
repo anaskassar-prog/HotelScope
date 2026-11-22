@@ -1,0 +1,4 @@
+{
+  "selected_model_id": "hist_gradient_boosting",
+  "criterion": "mean grouped CV F1"
+}

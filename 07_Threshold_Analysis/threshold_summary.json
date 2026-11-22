@@ -1,0 +1,86 @@
+{
+  "model_id": "hist_gradient_boosting",
+  "selected_threshold": 0.36,
+  "criterion": "maximum pooled training OOF F1 on grid 0..1 step 0.01",
+  "oof_selected_f1": 0.773501411977059,
+  "comparison": "strict greater-than",
+  "source_model_sha256": "4a90e58d8a861d50ef0005d3d1168cd34c18506449e0b29e74684fb7a450d7df",
+  "model_name": "Histogram Gradient Boosting",
+  "train_rows": 83573,
+  "validation_rows": 17922,
+  "oof_fits": 3,
+  "threshold_candidates": 101,
+  "group_overlap": 0,
+  "oof_baseline": {
+    "threshold": 0.5,
+    "accuracy": 0.828317758127625,
+    "precision": 0.797045462674822,
+    "recall": 0.7198048906547793,
+    "f1": 0.756458566724378,
+    "tn": 46942,
+    "fp": 5674,
+    "fn": 8674,
+    "tp": 22283,
+    "alerts": 27957
+  },
+  "oof_selected": {
+    "threshold": 0.36,
+    "accuracy": 0.8138154667177199,
+    "precision": 0.7039824064015262,
+    "recall": 0.8582549988693995,
+    "f1": 0.773501411977059,
+    "tn": 41444,
+    "fp": 11172,
+    "fn": 4388,
+    "tp": 26569,
+    "alerts": 37741
+  },
+  "validation_comparison": [
+    {
+      "policy": "Başlangıç",
+      "threshold": 0.5,
+      "accuracy": 0.8173752929360563,
+      "precision": 0.7817846360281785,
+      "recall": 0.7026986280717624,
+      "f1": 0.7401349741961095,
+      "tn": 9988,
+      "fp": 1301,
+      "fn": 1972,
+      "tp": 4661,
+      "alerts": 5962
+    },
+    {
+      "policy": "OOF ile seçilen",
+      "threshold": 0.36,
+      "accuracy": 0.8097310568016962,
+      "precision": 0.6996160039638301,
+      "recall": 0.8515000753806724,
+      "f1": 0.7681218550251598,
+      "tn": 8864,
+      "fp": 2425,
+      "fn": 985,
+      "tp": 5648,
+      "alerts": 8073
+    }
+  ],
+  "validation_changes": {
+    "tp": 987,
+    "fp": 1124,
+    "fn": -987,
+    "tn": -1124,
+    "alerts": 2111,
+    "f1": 0.02798688082905032
+  },
+  "probability_metrics": {
+    "roc_auc": 0.9091165968796154,
+    "average_precision": 0.8684777639402852,
+    "brier_score": 0.11673155994424583
+  },
+  "checks": {
+    "exact_oof_coverage": true,
+    "group_disjointness": true,
+    "cached_probabilities_match": true,
+    "policy_reload_match": true,
+    "threshold_boundary": true
+  }
+}

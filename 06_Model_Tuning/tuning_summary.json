@@ -1,0 +1,176 @@
+{
+  "train_rows": 83573,
+  "validation_rows": 17922,
+  "folds": 3,
+  "unique_training_groups": 61379,
+  "candidate_count": 18,
+  "cv_fit_count": 54,
+  "refit_count": 4,
+  "group_overlap": 0,
+  "seed": 42,
+  "selected_by_cv": "hist_gradient_boosting",
+  "cv_results": [
+    {
+      "model_id": "logistic",
+      "model": "Lojistik Regresyon",
+      "candidates": 4,
+      "cv_f1_mean": 0.7167450959147089,
+      "cv_f1_std": 0.004522110339000977,
+      "cv_train_f1_mean": 0.7256827176828325,
+      "cv_roc_auc_mean": 0.8675090507237503,
+      "best_params": {
+        "classifier__C": 1.0,
+        "classifier__class_weight": "balanced"
+      },
+      "elapsed_seconds": 28.138459599999806
+    },
+    {
+      "model_id": "tree",
+      "model": "Karar Ağacı",
+      "candidates": 6,
+      "cv_f1_mean": 0.7304196956527719,
+      "cv_f1_std": 0.0036553376951129883,
+      "cv_train_f1_mean": 0.7826796065611985,
+      "cv_roc_auc_mean": 0.8905806285616594,
+      "best_params": {
+        "classifier__max_depth": 14,
+        "classifier__min_samples_leaf": 20
+      },
+      "elapsed_seconds": 57.96456430000035
+    },
+    {
+      "model_id": "random_forest",
+      "model": "Random Forest",
+      "candidates": 4,
+      "cv_f1_mean": 0.7349992698973612,
+      "cv_f1_std": 0.0035970122998198266,
+      "cv_train_f1_mean": 0.9931496009379162,
+      "cv_roc_auc_mean": 0.9004420274885944,
+      "best_params": {
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 1
+      },
+      "elapsed_seconds": 712.1456374999998
+    },
+    {
+      "model_id": "hist_gradient_boosting",
+      "model": "Histogram Gradient Boosting",
+      "candidates": 4,
+      "cv_f1_mean": 0.7564670244265138,
+      "cv_f1_std": 0.006886329309205093,
+      "cv_train_f1_mean": 0.8244921438145073,
+      "cv_roc_auc_mean": 0.9153877169636546,
+      "best_params": {
+        "classifier__max_iter": 250,
+        "classifier__max_leaf_nodes": 31
+      },
+      "elapsed_seconds": 129.62817199999972
+    }
+  ],
+  "validation_results": [
+    {
+      "model_id": "logistic",
+      "model": "Lojistik Regresyon",
+      "training_f1": 0.7252627763682493,
+      "accuracy": 0.7707845106572927,
+      "balanced_accuracy": 0.7667859416067617,
+      "precision": 0.6696224640601908,
+      "recall": 0.7513945424393186,
+      "f1": 0.7081557260585394,
+      "roc_auc": 0.8601941665629339,
+      "average_precision": 0.7975880724679876,
+      "brier_score": 0.15095218164482593,
+      "log_loss": 0.46014760545619077,
+      "tn": 8830,
+      "fp": 2459,
+      "fn": 1649,
+      "tp": 4984
+    },
+    {
+      "model_id": "tree",
+      "model": "Karar Ağacı",
+      "training_f1": 0.7877820760799484,
+      "accuracy": 0.7997433322173865,
+      "balanced_accuracy": 0.7833373377437538,
+      "precision": 0.7337941628264208,
+      "recall": 0.7201869440675411,
+      "f1": 0.7269268812295518,
+      "roc_auc": 0.8788020481374069,
+      "average_precision": 0.8242523018765031,
+      "brier_score": 0.13442745387822527,
+      "log_loss": 0.6277846925179571,
+      "tn": 9556,
+      "fp": 1733,
+      "fn": 1856,
+      "tp": 4777
+    },
+    {
+      "model_id": "random_forest",
+      "model": "Random Forest",
+      "training_f1": 0.990941735951603,
+      "accuracy": 0.8159245619908493,
+      "balanced_accuracy": 0.7885647059238311,
+      "precision": 0.7909249563699825,
+      "recall": 0.6832504145936982,
+      "f1": 0.7331553829976543,
+      "roc_auc": 0.8940096664344149,
+      "average_precision": 0.8433995872909243,
+      "brier_score": 0.12500899177718694,
+      "log_loss": 0.5013588140394335,
+      "tn": 10091,
+      "fp": 1198,
+      "fn": 2101,
+      "tp": 4532
+    },
+    {
+      "model_id": "hist_gradient_boosting",
+      "model": "Histogram Gradient Boosting",
+      "training_f1": 0.8088982837586189,
+      "accuracy": 0.8173752929360563,
+      "balanced_accuracy": 0.7937268496900578,
+      "precision": 0.7817846360281785,
+      "recall": 0.7026986280717624,
+      "f1": 0.7401349741961095,
+      "roc_auc": 0.9091165968796154,
+      "average_precision": 0.8684777639402852,
+      "brier_score": 0.11673155994424583,
+      "log_loss": 0.352892423382836,
+      "tn": 9988,
+      "fp": 1301,
+      "fn": 1972,
+      "tp": 4661
+    }
+  ],
+  "fold_audit": [
+    {
+      "fold": 0,
+      "fit_rows": 55715,
+      "holdout_rows": 27858,
+      "fit_cancellation_rate": 0.37042089203984563,
+      "holdout_cancellation_rate": 0.3704142436642975,
+      "group_overlap": 0
+    },
+    {
+      "fold": 1,
+      "fit_rows": 55715,
+      "holdout_rows": 27858,
+      "fit_cancellation_rate": 0.37042089203984563,
+      "holdout_cancellation_rate": 0.3704142436642975,
+      "group_overlap": 0
+    },
+    {
+      "fold": 2,
+      "fit_rows": 55716,
+      "holdout_rows": 27857,
+      "fit_cancellation_rate": 0.3704142436642975,
+      "holdout_cancellation_rate": 0.37042754065405464,
+      "group_overlap": 0
+    }
+  ],
+  "sklearn_version": "1.9.1",
+  "split_hashes": {
+    "train": "DD4B85B80998208E549E9CF6149F5EA33B16CA149E4F65D3FD3B27F1AC570DE3",
+    "validation": "ED78DDAEB598AC85CDA60C39D90FDF85773DFA9FE182DE701141D25AD3FF0EA0"
+  },
+  "decision_rule": "probability > 0.5"
+}

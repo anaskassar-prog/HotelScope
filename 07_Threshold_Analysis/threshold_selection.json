@@ -1,0 +1,8 @@
+{
+  "model_id": "hist_gradient_boosting",
+  "selected_threshold": 0.36,
+  "criterion": "maximum pooled training OOF F1 on grid 0..1 step 0.01",
+  "oof_selected_f1": 0.773501411977059,
+  "comparison": "strict greater-than",
+  "source_model_sha256": "4a90e58d8a861d50ef0005d3d1168cd34c18506449e0b29e74684fb7a450d7df"
+}

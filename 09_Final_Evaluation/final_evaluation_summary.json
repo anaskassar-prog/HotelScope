@@ -1,0 +1,79 @@
+{
+  "test_rows": 17895,
+  "test_unique_exact_groups": 12758,
+  "test_canceled": 6634,
+  "model_id": "hist_gradient_boosting",
+  "threshold": 0.36,
+  "metrics": {
+    "threshold": 0.36,
+    "accuracy": 0.8176026823134954,
+    "precision": 0.7089015621125713,
+    "recall": 0.861923424781429,
+    "f1": 0.7779591836734694,
+    "tn": 8913,
+    "fp": 2348,
+    "fn": 916,
+    "tp": 5718,
+    "alerts": 8066,
+    "roc_auc": 0.9218448235801302,
+    "average_precision": 0.885924215546979,
+    "brier_score": 0.10854765838036606
+  },
+  "validation_metrics": {
+    "threshold": 0.36,
+    "accuracy": 0.8097310568016962,
+    "precision": 0.6996160039638301,
+    "recall": 0.8515000753806724,
+    "f1": 0.7681218550251598,
+    "tn": 8864,
+    "fp": 2425,
+    "fn": 985,
+    "tp": 5648,
+    "alerts": 8073,
+    "roc_auc": 0.9091165968796154,
+    "average_precision": 0.8684777639402852,
+    "brier_score": 0.11673155994424583
+  },
+  "intervals": [
+    {
+      "metric": "accuracy",
+      "estimate": 0.8176026823,
+      "lower_95": 0.8032595435,
+      "upper_95": 0.8297783953
+    },
+    {
+      "metric": "precision",
+      "estimate": 0.7089015621,
+      "lower_95": 0.6765585745,
+      "upper_95": 0.7381743551
+    },
+    {
+      "metric": "recall",
+      "estimate": 0.8619234248,
+      "lower_95": 0.8337959505,
+      "upper_95": 0.8840807285
+    },
+    {
+      "metric": "f1",
+      "estimate": 0.7779591837,
+      "lower_95": 0.7501264288,
+      "upper_95": 0.8020598896
+    }
+  ],
+  "policy_sha256": "04c227ee0787e1eacb94d8b5944bd9fa7fa9103d9d98bb241c1235dd007322ae",
+  "test_sha256": "003e2d89d40a1d56a36ae7a36331d33e39434959d2c10ac49bedcb196a9c478e",
+  "checks": {
+    "policy_unchanged": true,
+    "comparison_models_unchanged": true,
+    "split_hash_verified": true,
+    "subgroups_reconciled": true,
+    "no_fit_called": true,
+    "source_rows_disjoint": true
+  },
+  "limitations": [
+    "Random grouped split, not a future-time deployment test.",
+    "Bootstrap is conditional on a fixed fitted model, excludes training and selection uncertainty.",
+    "Exact duplicates grouped; unknown customer or travel-party dependence may remain.",
+    "Test has now been inspected; further tuning needs fresh independent evaluation."
+  ]
+}

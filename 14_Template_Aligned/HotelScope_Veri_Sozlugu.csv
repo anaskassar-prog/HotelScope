@@ -1,0 +1,33 @@
+﻿Alan,Tur,Aralik_veya_duzey,Eksik,Aciklama
+hotel,Kategorik / metin,2 farklı değer,0,Otel türü
+is_canceled,Sayısal,0 – 1,0,İptal etiketi
+lead_time,Sayısal,0 – 737,0,Rezervasyon ile varış arasındaki gün
+arrival_date_year,Sayısal,2015 – 2017,0,Varış yılı
+arrival_date_month,Kategorik / metin,12 farklı değer,0,Varış ayı
+arrival_date_week_number,Sayısal,1 – 53,0,Varış haftası
+arrival_date_day_of_month,Sayısal,1 – 31,0,Varış günü
+stays_in_weekend_nights,Sayısal,0 – 19,0,Hafta sonu gece sayısı
+stays_in_week_nights,Sayısal,0 – 50,0,Hafta içi gece sayısı
+adults,Sayısal,0 – 55,0,Yetişkin sayısı
+children,Sayısal,0.0 – 10.0,4,Çocuk sayısı
+babies,Sayısal,0 – 10,0,Bebek sayısı
+meal,Kategorik / metin,5 farklı değer,0,Yemek paketi
+country,Kategorik / metin,177 farklı değer,488,Ülke kodu
+market_segment,Kategorik / metin,8 farklı değer,0,Pazar segmenti
+distribution_channel,Kategorik / metin,5 farklı değer,0,Dağıtım kanalı
+is_repeated_guest,Sayısal,0 – 1,0,Tekrar gelen misafir göstergesi
+previous_cancellations,Sayısal,0 – 26,0,Önceki iptal sayısı
+previous_bookings_not_canceled,Sayısal,0 – 72,0,Önceki iptal olmayan rezervasyonlar
+reserved_room_type,Kategorik / metin,10 farklı değer,0,Rezerve oda türü
+assigned_room_type,Kategorik / metin,12 farklı değer,0,Atanan oda türü
+booking_changes,Sayısal,0 – 21,0,Rezervasyon değişikliği sayısı
+deposit_type,Kategorik / metin,3 farklı değer,0,Depozito türü
+agent,Sayısal,1.0 – 535.0,16340,Acente kodu
+company,Sayısal,6.0 – 543.0,112593,Şirket kodu
+days_in_waiting_list,Sayısal,0 – 391,0,Bekleme listesinde geçen gün
+customer_type,Kategorik / metin,4 farklı değer,0,Müşteri türü
+adr,Sayısal,-6.38 – 5400.0,0,Ortalama günlük fiyat
+required_car_parking_spaces,Sayısal,0 – 8,0,İstenen park yeri sayısı
+total_of_special_requests,Sayısal,0 – 5,0,Özel istek sayısı
+reservation_status,Kategorik / metin,3 farklı değer,0,Son rezervasyon durumu
+reservation_status_date,Kategorik / metin,926 farklı değer,0,Son durum tarihi

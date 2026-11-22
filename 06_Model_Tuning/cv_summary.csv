@@ -1,0 +1,5 @@
+﻿model_id,model,candidates,cv_f1_mean,cv_f1_std,cv_train_f1_mean,cv_roc_auc_mean,best_params,elapsed_seconds
+logistic,Lojistik Regresyon,4,0.7167450959147089,0.004522110339000977,0.7256827176828325,0.8675090507237503,"{'classifier__C': 1.0, 'classifier__class_weight': 'balanced'}",28.138459599999806
+tree,Karar Ağacı,6,0.7304196956527719,0.0036553376951129883,0.7826796065611985,0.8905806285616594,"{'classifier__max_depth': 14, 'classifier__min_samples_leaf': 20}",57.96456430000035
+random_forest,Random Forest,4,0.7349992698973612,0.0035970122998198266,0.9931496009379162,0.9004420274885944,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 1}",712.1456374999998
+hist_gradient_boosting,Histogram Gradient Boosting,4,0.7564670244265138,0.006886329309205093,0.8244921438145073,0.9153877169636546,"{'classifier__max_iter': 250, 'classifier__max_leaf_nodes': 31}",129.62817199999972

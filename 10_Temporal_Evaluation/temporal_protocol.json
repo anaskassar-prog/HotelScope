@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-16T09:50:44.199307+00:00",
+  "experiment": "exploratory arrival-cohort temporal robustness",
+  "train_arrival_before": "2016-07-01",
+  "validation_arrival_before": "2017-01-01",
+  "test_arrival_from": "2017-01-01",
+  "label_availability": "Train status date < 2016-07-01; validation status date < 2017-01-01; others excluded",
+  "selected_model": "hist_gradient_boosting",
+  "models": [
+    "logistic",
+    "tree",
+    "hist_gradient_boosting"
+  ],
+  "threshold_selection": "validation F1 over 0..1 step .01; ties nearest .5 then higher",
+  "hyperparameters": "Cloned from prior tuned models, all learned state reset. Prior full-dataset exposure makes this exploratory.",
+  "no_refit_after_validation": true,
+  "original_files_sha256": {
+    "07_Threshold_Analysis\\decision_policy.joblib": "04c227ee0787e1eacb94d8b5944bd9fa7fa9103d9d98bb241c1235dd007322ae",
+    "09_Final_Evaluation\\final_evaluation_summary.json": "9b968eb5bf379d91cf41b5add87f4ff7042fd8e451e703e64d59665ed6def7bf",
+    "06_Model_Tuning\\logistic_tuned_pipeline.joblib": "857fd664fd62c1c17c42ff14578c3b7824d041502f2484d5144f9f1d953bdbf5",
+    "06_Model_Tuning\\tree_tuned_pipeline.joblib": "49de402c933112a7c5aa0d50a43c6801c5a10fd773015f8683c58bf4c0f7ea19",
+    "06_Model_Tuning\\hist_gradient_boosting_tuned_pipeline.joblib": "4a90e58d8a861d50ef0005d3d1168cd34c18506449e0b29e74684fb7a450d7df"
+  }
+}
