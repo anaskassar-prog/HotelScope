@@ -1,6 +1,6 @@
 # HotelScope — FET445
 
-[Türkçe sunum · MP4 · 02:32](presentation/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_Presentation.mp4?raw=true) · [Proje raporu](report/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_ProjectReport.pdf) · [Proje önerisi](report/AnasKassar_22040101102_HotelScope_FET445_ProjectOutline.pdf) · [Test sonuçları](results/test.csv)
+[Proje raporu](report/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_ProjectReport.pdf) · [Proje önerisi](report/AnasKassar_22040101102_HotelScope_FET445_ProjectOutline.pdf) · [Test sonuçları](results/test.csv)
 
 Rezervasyon anında bilinen bilgilerle iptalleri tahmin ettik. Üç katlı çapraz doğrulamada tüm uygun sütunlarla eğitilen gradyan artırma modeli en yüksek ortalama F1 puanını aldı. Ayrılan 23.853 rezervasyonda model, 8.832 iptalin 7.702’sini yakaladı ve 3.519 yanlış alarm verdi. Test F1 puanı 0,768 oldu.
 
