@@ -1,0 +1,33 @@
+﻿Alan,Açıklama,Tür,Birim veya kategoriler,Eksik sayı,Eksik %,Eğitim eksik %,Rol,Gerekçe
+hotel,Otel türü,Kategorik,"City Hotel, Resort Hotel",0,0.0,0.0,Öznitelik,
+is_canceled,İptal etiketi,İkili,0 iptal değil / 1 iptal,0,0.0,0.0,Hedef,Hedef; modele girdi olarak verilmez.
+lead_time,Rezervasyon ile varış arasındaki gün,Sayısal,gün,0,0.0,0.0,Öznitelik,
+arrival_date_year,Varış yılı,Sayısal,yıl,0,0.0,0.0,Öznitelik,
+arrival_date_month,Varış ayı,Sıralı,"April, August, December, February, January, July, June, March, May, November, October, September",0,0.0,0.0,Öznitelik,
+arrival_date_week_number,Varış haftası,Sayısal,hafta,0,0.0,0.0,Öznitelik,
+arrival_date_day_of_month,Varış günü,Sayısal,gün,0,0.0,0.0,Öznitelik,
+stays_in_weekend_nights,Hafta sonu gece sayısı,Sayısal,gece,0,0.0,0.0,Öznitelik,
+stays_in_week_nights,Hafta içi gece sayısı,Sayısal,gece,0,0.0,0.0,Öznitelik,
+adults,Yetişkin sayısı,Sayısal,kişi,0,0.0,0.0,Öznitelik,
+children,Çocuk sayısı,Sayısal,kişi,4,0.00335,0.00419,Öznitelik,
+babies,Bebek sayısı,Sayısal,kişi,0,0.0,0.0,Öznitelik,
+meal,Yemek paketi,Kategorik,"BB, FB, HB, SC, Undefined",0,0.0,0.0,Öznitelik,
+country,Ülke kodu,Kategorik,177 ayrı kod (kategori_listesi.csv),488,0.40874,0.40299,Öznitelik,
+market_segment,Pazar segmenti,Kategorik,"Aviation, Complementary, Corporate, Direct, Groups, Offline TA/TO, Online TA, Undefined",0,0.0,0.0,Öznitelik,
+distribution_channel,Dağıtım kanalı,Kategorik,"Corporate, Direct, GDS, TA/TO, Undefined",0,0.0,0.0,Öznitelik,
+is_repeated_guest,Tekrar gelen misafir göstergesi,İkili,0 hayır / 1 evet,0,0.0,0.0,Öznitelik,
+previous_cancellations,Önceki iptal sayısı,Sayısal,adet,0,0.0,0.0,Öznitelik,
+previous_bookings_not_canceled,Önceki iptal olmayan rezervasyonlar,Sayısal,adet,0,0.0,0.0,Öznitelik,
+reserved_room_type,Rezerve oda türü,Kategorik,"A, B, C, D, E, F, G, H, L, P",0,0.0,0.0,Öznitelik,
+assigned_room_type,Atanan oda türü,Kategorik,"A, B, C, D, E, F, G, H, I, K, L, P",0,0.0,0.0,Dışarıda,Oda ataması rezervasyondan sonra değişebilir.
+booking_changes,Rezervasyon değişikliği sayısı,Sayısal,adet,0,0.0,0.0,Dışarıda,Rezervasyon sonrasındaki değişiklikleri içerir.
+deposit_type,Depozito türü,Kategorik,"No Deposit, Non Refund, Refundable",0,0.0,0.0,Dışarıda,İlk kayıt anındaki değeri doğrulanmadı.
+agent,Acente kodu,Kategorik,333 ayrı kod (kategori_listesi.csv),16340,13.68624,13.85432,Öznitelik,
+company,Şirket kodu,Kategorik,352 ayrı kod (kategori_listesi.csv),112593,94.30689,94.264,Dışarıda,Yüksek eksiklik nedeniyle dışlandı.
+days_in_waiting_list,Bekleme listesinde geçen gün,Sayısal,gün,0,0.0,0.0,Dışarıda,Son bekleme süresi ilk kayıt anında bilinmeyebilir.
+customer_type,Müşteri türü,Kategorik,"Contract, Group, Transient, Transient-Party",0,0.0,0.0,Öznitelik,
+adr,Ortalama günlük fiyat,Sayısal,gecelik fiyat (para birimi belirtilmemiş),0,0.0,0.0,Dışarıda,Son hesaplanan ortalama fiyatın ilk rezervasyonda bilindiği doğrulanmadı.
+required_car_parking_spaces,İstenen park yeri sayısı,Sayısal,adet,0,0.0,0.0,Dışarıda,İsteklerin kaydedildiği zaman doğrulanmadı.
+total_of_special_requests,Özel istek sayısı,Sayısal,adet,0,0.0,0.0,Dışarıda,İstekler rezervasyon sonrasında güncellenebilir.
+reservation_status,Son rezervasyon durumu,Kategorik,"Canceled, Check-Out, No-Show",0,0.0,0.0,Dışarıda,Sonucu doğrudan bildirir.
+reservation_status_date,Son durum tarihi,Tarih,YYYY-AA-GG,0,0.0,0.0,Dışarıda,Son durumun tarihidir.

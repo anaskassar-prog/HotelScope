@@ -1,0 +1,36 @@
+{
+  "rows": 119390,
+  "columns": 32,
+  "positive": 44224,
+  "train": 95537,
+  "train_cancel": 35392,
+  "holdout": 23853,
+  "groups": 81883,
+  "overlap": 0,
+  "duplicates": 25636,
+  "empty_rooms": 136,
+  "zero_nights": 551,
+  "lead_q99": 443.0,
+  "lead_max": 709,
+  "adr_min": -6.38,
+  "adr_max": 5400.0,
+  "missing": {
+    "children": 4,
+    "country": 385,
+    "agent": 13236,
+    "company": 90057
+  },
+  "counts": {
+    "-1": 23853,
+    "0": 31911,
+    "1": 31814,
+    "2": 31812
+  },
+  "train_types": {
+    "City Hotel": 0.41626272992815977,
+    "Resort Hotel": 0.28035525743742623
+  },
+  "lead_corr": 0.3160966456556784,
+  "nights_corr": 0.8659287436458514,
+  "guests_corr": 0.879715093248193
+}

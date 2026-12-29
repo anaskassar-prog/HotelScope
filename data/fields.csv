@@ -1,0 +1,33 @@
+﻿Alan,Aciklama
+hotel,Otel türü
+is_canceled,İptal etiketi
+lead_time,Rezervasyon ile varış arasındaki gün
+arrival_date_year,Varış yılı
+arrival_date_month,Varış ayı
+arrival_date_week_number,Varış haftası
+arrival_date_day_of_month,Varış günü
+stays_in_weekend_nights,Hafta sonu gece sayısı
+stays_in_week_nights,Hafta içi gece sayısı
+adults,Yetişkin sayısı
+children,Çocuk sayısı
+babies,Bebek sayısı
+meal,Yemek paketi
+country,Ülke kodu
+market_segment,Pazar segmenti
+distribution_channel,Dağıtım kanalı
+is_repeated_guest,Tekrar gelen misafir göstergesi
+previous_cancellations,Önceki iptal sayısı
+previous_bookings_not_canceled,Önceki iptal olmayan rezervasyonlar
+reserved_room_type,Rezerve oda türü
+assigned_room_type,Atanan oda türü
+booking_changes,Rezervasyon değişikliği sayısı
+deposit_type,Depozito türü
+agent,Acente kodu
+company,Şirket kodu
+days_in_waiting_list,Bekleme listesinde geçen gün
+customer_type,Müşteri türü
+adr,Ortalama günlük fiyat
+required_car_parking_spaces,İstenen park yeri sayısı
+total_of_special_requests,Özel istek sayısı
+reservation_status,Son rezervasyon durumu
+reservation_status_date,Son durum tarihi

@@ -1,0 +1,46 @@
+{
+  "seed": 445,
+  "primary": "F1",
+  "threshold": 0.5,
+  "selected": "ALL",
+  "locks": {
+    "ANOVA": {
+      "route": "ANOVA",
+      "split": "37e620a64475f956af2527746e724a52bb288ed25de575010f0774420b9fac33",
+      "seconds": 128.61383959998784,
+      "winner": "HGB",
+      "refit_s": 9.391820192337036,
+      "model_sha256": "d64e480f232406266b3d8adf8c6b686968b4f1175b2e28cb7ef7b63cf2fb6a41"
+    },
+    "RFE": {
+      "route": "RFE",
+      "split": "37e620a64475f956af2527746e724a52bb288ed25de575010f0774420b9fac33",
+      "seconds": 183.433996199994,
+      "winner": "HGB",
+      "refit_s": 13.882911682128906,
+      "model_sha256": "80c6d52c00cb9010659b5b107bd15618856bb2b680769808c1c80662ceb246fe"
+    },
+    "L1": {
+      "route": "L1",
+      "split": "37e620a64475f956af2527746e724a52bb288ed25de575010f0774420b9fac33",
+      "seconds": 426.3778508999967,
+      "winner": "RF",
+      "refit_s": 55.79980230331421,
+      "model_sha256": "6f00c08f3d12cc064ff954ce9f0cce4a5966698847d34b80e558553e262940f7"
+    },
+    "ALL": {
+      "route": "ALL",
+      "split": "37e620a64475f956af2527746e724a52bb288ed25de575010f0774420b9fac33",
+      "seconds": 262.9756352999975,
+      "winner": "HGB",
+      "refit_s": 19.34679627418518,
+      "model_sha256": "fe9d8c0727660887c337678b6dabff070611ef6a13e540799c0bbc5d383f8b70"
+    }
+  },
+  "grid_sha": {
+    "ANOVA": "d3c4ca7bccc756fc283777032ce0c935080b3f29192d8d75dfc0b4ea7858ac5f",
+    "RFE": "6e5b70af74ead8b8b18fe6c14b511cffe511a5704cd89ca27b2c154ad87c3ed5",
+    "L1": "c80ab36fa8d8fe70cdc15eb4b08457d27776adcdffdf6f40dae5ce667750c06e",
+    "ALL": "d1b9a9dea1a80e4aae036f419c1f79e47084a82fe7adb0e7fab33c014adb873d"
+  }
+}

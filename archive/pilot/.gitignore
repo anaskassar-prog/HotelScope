@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.runtime/
+.env
+.env.*
+.ipynb_checkpoints/
+*.log
+*.zip
+data/hotel_bookings.csv
+data/splits/
+*.npy
+*.npz
+*.joblib
+!07_Threshold_Analysis/decision_policy.joblib

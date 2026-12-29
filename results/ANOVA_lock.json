@@ -1,0 +1,8 @@
+{
+  "route": "ANOVA",
+  "split": "37e620a64475f956af2527746e724a52bb288ed25de575010f0774420b9fac33",
+  "seconds": 128.61383959998784,
+  "winner": "HGB",
+  "refit_s": 9.391820192337036,
+  "model_sha256": "d64e480f232406266b3d8adf8c6b686968b4f1175b2e28cb7ef7b63cf2fb6a41"
+}
