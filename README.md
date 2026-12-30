@@ -1,14 +1,12 @@
 # HotelScope — FET445
 
-[Proje raporu](report/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_ProjectReport.pdf) · [Proje önerisi](report/AnasKassar_22040101102_HotelScope_FET445_ProjectOutline.pdf) · [Test sonuçları](results/test.csv)
-
-Rezervasyon anında bilinen bilgilerle iptalleri tahmin ettik. Üç katlı çapraz doğrulamada tüm uygun sütunlarla eğitilen gradyan artırma modeli en yüksek ortalama F1 puanını aldı. Ayrılan 23.853 rezervasyonda model, 8.832 iptalin 7.702’sini yakaladı ve 3.519 yanlış alarm verdi. Test F1 puanı 0,768 oldu.
+İlk rezervasyon bilgileriyle iptal tahmini. Ekip, yeni modelleme ölçütlerine göre aynı veriyi, bölmeyi, dönüşümleri, ölçütleri ve model ailelerini kullanır. Her yol farklı bir sütun kümesi seçer.
 
 | Sıra | Ekip üyesi | Öğrenci no | Defterde incelenen yol |
 | --- | --- | --- | --- |
-| 1 | [Anas Kassar](AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_1.ipynb) | 22040101102 | ANOVA F, ortak sonuç denetimi, maliyet senaryosu ve hata analizi |
-| 2 | [Youssef Ellhadir Elkhadiri](YoussefEllhadirElkhadiri_22040101102_22040101163_23040301013_HotelScope_FET445_2.ipynb) | 22040101163 | RFE, katlar arası kararlılık ve orman derinliği |
-| 3 | [Obada Alghourani](ObadaAlghourani_22040101102_22040101163_23040301013_HotelScope_FET445_3.ipynb) | 23040301013 | L1, katsayı seyrekliği ve otel türü kırılımları |
+| 1 | Anas Kassar | 22040101102 | ANOVA F, ortak sonuç denetimi, maliyet senaryosu ve hata analizi |
+| 2 | Youssef Ellhadir Elkhadiri | 22040101163 | RFE, katlar arası kararlılık ve orman derinliği |
+| 3 | Obada Alghourani | 23040301013 | L1, katsayı seyrekliği ve otel türü kırılımları |
 
 ## Kurulum
 
@@ -52,6 +50,8 @@ data/veri_sozlugu.csv dosyasında 32 ham alanın açıklaması, rolü, birimi ve
 - results/frozen.json dört finalisti ve genel kararı testten önce sabitler. Her finalist için aynı ayrılmış bölümde bir kere tahmin alınır. Ana seçim testten sonra değiştirilmez. Daha önce aynı ham veriyle pilot çalışma yapılmıştır. Bu sonuçlar yeni bir otelde bağımsız doğrulama anlamına gelmez.
 - results/team.csv, 20 model-yol satırını ve yalnızca finalistlerin test skorlarını verir. results/test.csv, results/groups.csv ve results/importance.csv sırasıyla son puanları, hata kırılımlarını ve eğitim içi permütasyon önemini içerir. Dört tahmin dosyası model seçmek için kullanılmaz.
 
-## Önceki çalışma
+## Sunum, rapor ve proje deposu
 
-[Arşiv](archive/pilot) ilk deneyi içerir. Bu deneyin veri ayrımı ve sonuçları farklıdır. FET445 değerlendirmesi için kök dizindeki üç defteri, `results` klasörünü ve yukarıdaki raporu kullanın.
+[PowerPoint sunumu](presentation/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_Presentation.pptx) · [YouTube sunumu](https://youtu.be/H5KC6BX3OK0) · [MP4 sunumu (02:58)](presentation/AnasKassar_22040101102_22040101163_23040301013_HotelScope_FET445_Presentation.mp4)
+
+Proje raporu ve proje önerisi PDF olarak `report` klasöründe yer alır. [HotelScope proje deposu](https://github.com/anaskassar-prog/HotelScope)
